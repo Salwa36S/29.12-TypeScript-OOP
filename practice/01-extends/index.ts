@@ -24,7 +24,7 @@ class Admin extends User{
      super(name)
   }
  override describe(): string {
-   return `${super.describe()}(admin: ${this.permissions.join(',')})`
+   return `${super.describe()} (admin: ${this.permissions.join(', ')})`
  }
 }
 const people: User[] = [new User("Max"), new Admin("Ana", ["edit", "delete"])];

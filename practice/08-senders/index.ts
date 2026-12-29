@@ -22,13 +22,13 @@ class EmailSender implements Sender{
 }
 class SmsSender implements Sender{
  send(to: string, text: string): string {
-   return ` SMS to ${to}: ${text}`
+   return `SMS to ${to}: ${text}`
  }
 }
 class Notifier{
   constructor(private sender:Sender){}
   welcome(to:string){
-    return this.sender.send(to,' Welcome!')
+    return this.sender.send(to,'Welcome!')
   }
 }
 const email = new Notifier(new EmailSender());

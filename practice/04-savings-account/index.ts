@@ -10,7 +10,7 @@
 // Balance: 100
 // Balance: 110 (savings)
 
-import { th } from "motion/react-m";
+
 
 class Account {
   protected balance = 0;

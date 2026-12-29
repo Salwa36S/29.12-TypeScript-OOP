@@ -26,7 +26,7 @@ class Song extends Media{
     super(title)
   }
  override play():string{
-  return `${this.title} play by ${this.artist}`
+    return `Playing ${this.title} by ${this.artist}`
  }
 }
 class Video extends Media{
@@ -34,7 +34,7 @@ class Video extends Media{
     super(title)
   }
 override play():string{
-  return `${super.play()} ${this.title } play (${this.seconds}s)`
+  return `${super.play()} (${this.seconds}s)`
 }
 }
 const playlist: Media[] = [new Song("Hello", "Adele"), new Video("Trip", 90), new Media("Noise")];
